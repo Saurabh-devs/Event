@@ -1,320 +1,3 @@
-// import React from "react";
-// import { useParams } from "react-router-dom";
-// import { FaStar, FaPhone } from "react-icons/fa";
-
-// // Same data or ideally imported from a separate data file
-// const planners = [
-//   {
-//     id: 1,
-//     name: "Elegant Events",
-//     rating: 4.9,
-//     price: "₹50,000",
-//     location: "Hyderabad",
-//     image: "/images/photo1.jpg",
-//     phone: "+91 91234 56780",
-//     description: "Specializes in luxury weddings, corporate events, and themed parties.",
-//     portfolio: [
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//     ],
-//   },
-//   {
-//     id: 2,
-//     name: "Dream Planners",
-//     rating: 4.7,
-//     price: "₹45,000",
-//     location: "Bangalore",
-//     image: "/images/photo2.jpg",
-//     phone: "+91 90123 45678",
-//     description: "Known for destination weddings and corporate summits.",
-//     portfolio: [
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//     ],
-//   },
-// ];
-
-// const PlannerDetails = () => {
-//   const { id } = useParams();
-//   const planner = planners.find((p) => p.id === parseInt(id));
-
-//   if (!planner) {
-//     return <h2 style={{ textAlign: "center", marginTop: "50px" }}>Planner not found</h2>;
-//   }
-
-//   return (
-//     <div style={{ padding: "40px 24px" }}>
-//       <h1 style={{ fontSize: 28, fontWeight: 700, marginBottom: 16 }}>
-//         {planner.name}
-//       </h1>
-//       <div style={{ display: "flex", gap: 24 }}>
-//         <img
-//           src={planner.image}
-//           alt={planner.name}
-//           style={{
-//             width: 300,
-//             height: 200,
-//             borderRadius: 12,
-//             objectFit: "cover",
-//           }}
-//         />
-//         <div>
-//           <p><FaStar color="#fbbf24" /> {planner.rating}</p>
-//           <p><strong>Location:</strong> {planner.location}</p>
-//           <p><strong>Price:</strong> {planner.price}</p>
-//           <p><FaPhone color="#059669" /> {planner.phone}</p>
-//           <p style={{ marginTop: 12 }}>{planner.description}</p>
-//         </div>
-//       </div>
-
-//       <h2 style={{ marginTop: 32 }}>Portfolio</h2>
-//       <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
-//         {planner.portfolio.map((img, index) => (
-//           <img
-//             key={index}
-//             src={img}
-//             alt={`portfolio-${index}`}
-//             style={{ width: 200, height: 150, borderRadius: 8, objectFit: "cover" }}
-//           />
-//         ))}
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default PlannerDetails;
-
-
-
-// import React from "react";
-// import { useParams } from "react-router-dom";
-// import { FaStar, FaPhone, FaArrowLeft } from "react-icons/fa";
-
-// const planners = [
-//   {
-//     id: 1,
-//     name: "Elegant Events",
-//     rating: 4.9,
-//     price: "₹50,000",
-//     location: "Hyderabad",
-//     image: "/images/photo1.jpg",
-//     phone: "+91 91234 56780",
-//     description: "Specializes in luxury weddings, corporate events, and themed parties.",
-//     portfolio: [
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//       "/images/photo1.jpg",
-//       "/images/photo2.jpg",
-//       "/images/photo3.jpg",
-//       "/images/photo1.jpg",
-//     ],
-//   },
-//   {
-//     id: 2,
-//     name: "Dream Planners",
-//     rating: 4.7,
-//     price: "₹45,000",
-//     location: "Bangalore",
-//     image: "/images/photo2.jpg",
-//     phone: "+91 90123 45678",
-//     description: "Known for destination weddings and corporate summits.",
-//     portfolio: ["/images/photo2.jpg", "/images/photo3.jpg"],
-//   },
-// ];
-
-// const PlannerDetails = () => {
-//   const { id } = useParams();
-//   const planner = planners.find((p) => p.id === parseInt(id));
-
-//   if (!planner) {
-//     return (
-//       <h2 style={{ textAlign: "center", marginTop: "50px", color: "#6b7280" }}>
-//         Planner not found
-//       </h2>
-//     );
-//   }
-
-//   return (
-//     <div
-//       style={{
-//         padding: "40px 24px",
-//         maxWidth: "1200px",
-//         margin: "0 auto",
-//         fontFamily: "Poppins, sans-serif",
-//       }}
-//     >
-//       {/* Header Section */}
-//       <header
-//         style={{
-//           textAlign: "center",
-//           marginBottom: "40px",
-//           position: "relative",
-//           paddingBottom: "12px",
-//         }}
-//       >
-//         <FaArrowLeft
-//           size={20}
-//           style={{
-//             position: "absolute",
-//             left: 0,
-//             top: "50%",
-//             transform: "translateY(-50%)",
-//             cursor: "pointer",
-//             color: "#059669",
-//           }}
-//           onClick={() => window.history.back()}
-//         />
-//         <h1
-//           style={{
-//             fontSize: "2.2rem",
-//             fontWeight: 700,
-//             color: "#1f2937",
-//             letterSpacing: "1px",
-//           }}
-//         >
-//           {planner.name}
-//         </h1>
-//         <p style={{ color: "#6b7280", marginTop: "8px" }}>
-//           {planner.location} • Rated {planner.rating} ★
-//         </p>
-//       </header>
-
-//       {/* Main Info Section */}
-//       <div
-//         style={{
-//           display: "flex",
-//           flexWrap: "wrap",
-//           gap: "24px",
-//           alignItems: "flex-start",
-//           justifyContent: "center",
-//           marginBottom: "40px",
-//         }}
-//       >
-//         <img
-//           src={planner.image}
-//           alt={planner.name}
-//           style={{
-//             width: "320px",
-//             height: "220px",
-//             borderRadius: "16px",
-//             objectFit: "cover",
-//             boxShadow: "0 4px 12px rgba(0,0,0,0.1)",
-//           }}
-//         />
-//         <div style={{ flex: 1, minWidth: "260px" }}>
-//           <p style={{ fontSize: "1rem", marginBottom: "8px" }}>
-//             <FaStar color="#fbbf24" /> <strong>{planner.rating}</strong>
-//           </p>
-//           <p style={{ marginBottom: "8px" }}>
-//             <strong>Location:</strong> {planner.location}
-//           </p>
-//           <p style={{ marginBottom: "8px" }}>
-//             <strong>Price:</strong> {planner.price}
-//           </p>
-//           <p style={{ marginBottom: "8px", display: "flex", alignItems: "center", gap: "6px" }}>
-//             <FaPhone color="#059669" /> {planner.phone}
-//           </p>
-//           <p
-//             style={{
-//               marginTop: "12px",
-//               color: "#4b5563",
-//               lineHeight: "1.6",
-//               fontSize: "0.95rem",
-//             }}
-//           >
-//             {planner.description}
-//           </p>
-//         </div>
-//       </div>
-
-//       {/* Portfolio Section */}
-//       <section>
-//         <h2
-//           style={{
-//             fontSize: "1.8rem",
-//             fontWeight: 600,
-//             marginBottom: "16px",
-//             color: "#1f2937",
-//             textAlign: "center",
-//           }}
-//         >
-//           Portfolio
-//         </h2>
-
-//         <div
-//           style={{
-//             display: "flex",
-//             gap: "16px",
-//             overflowX: "auto",
-//             padding: "10px 0",
-//             scrollBehavior: "smooth",
-//           }}
-//         >
-//           {planner.portfolio.map((img, index) => (
-//             <div
-//               key={index}
-//               style={{
-//                 flex: "0 0 auto",
-//                 position: "relative",
-//                 width: "220px",
-//                 height: "160px",
-//                 borderRadius: "12px",
-//                 overflow: "hidden",
-//                 boxShadow: "0 4px 10px rgba(0,0,0,0.1)",
-//                 transition: "transform 0.3s ease",
-//               }}
-//               onMouseEnter={(e) => (e.currentTarget.style.transform = "scale(1.05)")}
-//               onMouseLeave={(e) => (e.currentTarget.style.transform = "scale(1)")}
-//             >
-//               <img
-//                 src={img}
-//                 alt={`portfolio-${index}`}
-//                 style={{
-//                   width: "100%",
-//                   height: "100%",
-//                   objectFit: "cover",
-//                 }}
-//               />
-//             </div>
-//           ))}
-//         </div>
-//       </section>
-//     </div>
-//   );
-// };
-
-// export default PlannerDetails;
-
-
-
-
-
-
-
-
-
-
-
 
 import React, { useState } from "react";
 import { useParams } from "react-router-dom";
@@ -331,13 +14,12 @@ const planners = [
     phone: "+91 91234 56780",
     description: "Specializes in luxury weddings, corporate events, and themed parties.",
     portfolio: [
-      "/images/photo1.jpg",
-      "/images/photo2.jpg",
-      "/images/photo3.jpg",
-      "/images/photo1.jpg",
-      "/images/photo2.jpg",
-      "/images/photo3.jpg",
-      "/images/photo1.jpg",
+      "/images/port1.jpg",
+      "/images/port2.jpg",
+      "/images/port3.jpg",
+      "/images/port4.jpg",
+      "/images/port5.jpg",
+      "/images/port6.jpg",
     ],
   },
   {
@@ -349,7 +31,50 @@ const planners = [
     image: "/images/photo2.jpg",
     phone: "+91 90123 45678",
     description: "Known for destination weddings and corporate summits.",
-    portfolio: ["/images/photo2.jpg", "/images/photo3.jpg"],
+    portfolio: [
+      "/images/port1.jpg",
+      "/images/port2.jpg",
+      "/images/port3.jpg",
+      "/images/port4.jpg",
+      "/images/port5.jpg",
+      "/images/port6.jpg",
+    ],
+  },
+  {
+    id: 3,
+    name: "Dream Planners",
+    rating: 4.7,
+    price: "₹45,000",
+    location: "Bangalore",
+    image: "/images/photo2.jpg",
+    phone: "+91 90123 45678",
+    description: "Known for destination weddings and corporate summits.",
+    portfolio: [
+      "/images/port1.jpg",
+      "/images/port2.jpg",
+      "/images/port3.jpg",
+      "/images/port4.jpg",
+      "/images/port5.jpg",
+      "/images/port6.jpg",
+    ],
+  },
+  {
+    id: 4,
+    name: "Dream Planners",
+    rating: 4.7,
+    price: "₹45,000",
+    location: "Bangalore",
+    image: "/images/photo2.jpg",
+    phone: "+91 90123 45678",
+    description: "Known for destination weddings and corporate summits.",
+    portfolio: [
+      "/images/port1.jpg",
+      "/images/port2.jpg",
+      "/images/port3.jpg",
+      "/images/port4.jpg",
+      "/images/port5.jpg",
+      "/images/port6.jpg",
+    ],
   },
 ];
 

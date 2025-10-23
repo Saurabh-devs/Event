@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { FaStar, FaPhone, FaWhatsapp, FaChevronDown, FaChevronUp } from "react-icons/fa";
 import { Link } from "react-router-dom";
 
-// === Sample Data ===
+ 
 const planners = [
   {
     id: 1,
@@ -198,8 +198,7 @@ const ServiceCard = ({ service }) => (
       </div>
     </div>
 
-    {/* Toggle Contact Section */}
-    {/* <ContactSection callNumber={service.call} whatsappNumber={service.whatsapp} /> */}
+  
 
 
 

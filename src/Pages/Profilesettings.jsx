@@ -2,84 +2,132 @@ import React from "react";
 
 const ProfileSettings = () => {
   return (
-    <div className="profile-settings-page" style={{ padding: "40px 24px" }}>
-      <h1 style={{ fontSize: 28, fontWeight: 700, marginBottom: 8 }}>
-        Profile & Settings
-      </h1>
-      <p style={{ color: "#6b7280", marginBottom: 32 }}>
-        Manage your personal information and account preferences.
-      </p>
+    <div
+      className="profile-settings-page"
+      style={{
+        padding: "60px 24px",
+        background: "linear-gradient(135deg, #f9fafb, #eef2ff)",
+        minHeight: "100vh",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+      }}
+    >
+      <div style={{ textAlign: "center", marginBottom: 40 }}>
+        <h1
+          style={{
+            fontSize: 32,
+            fontWeight: 700,
+            color: "#111827",
+            marginBottom: 8,
+          }}
+        >
+          👤 Profile & Settings
+        </h1>
+        <p style={{ color: "#6b7280", fontSize: 16 }}>
+          Manage your personal information, preferences, and notifications.
+        </p>
+      </div>
 
-      {/* Profile Information */}
+      {/* Profile Information Card */}
       <div
         style={{
-          background: "#fff",
-          border: "1px solid #e5e7eb",
-          borderRadius: 12,
-          padding: 24,
-          marginBottom: 32,
-          maxWidth: 600,
+          background: "#ffffff",
+          borderRadius: 16,
+          boxShadow: "0 4px 20px rgba(0,0,0,0.05)",
+          padding: "32px 28px",
+          marginBottom: 40,
+          width: "100%",
+          maxWidth: 700,
+          transition: "transform 0.2s ease, box-shadow 0.2s ease",
+        }}
+        onMouseEnter={(e) => {
+          e.currentTarget.style.transform = "translateY(-3px)";
+          e.currentTarget.style.boxShadow = "0 8px 30px rgba(0,0,0,0.08)";
+        }}
+        onMouseLeave={(e) => {
+          e.currentTarget.style.transform = "translateY(0)";
+          e.currentTarget.style.boxShadow = "0 4px 20px rgba(0,0,0,0.05)";
         }}
       >
-        <h2 style={{ fontSize: 20, fontWeight: 600, marginBottom: 16 }}>
-          Profile Information
+        <h2
+          style={{
+            fontSize: 22,
+            fontWeight: 600,
+            color: "#1f2937",
+            marginBottom: 20,
+          }}
+        >
+          🪪 Profile Information
         </h2>
-        <div style={{ display: "grid", gap: 16 }}>
+
+        <div style={{ display: "grid", gap: 20 }}>
+          {[
+            { label: "Full Name", type: "text", value: "John Doe" },
+            { label: "Email", type: "email", value: "john.doe@example.com" },
+            { label: "Phone", type: "tel", value: "+91 98765 43210" },
+          ].map((field, index) => (
+            <div key={index}>
+              <label
+                style={{
+                  display: "block",
+                  marginBottom: 6,
+                  fontWeight: 500,
+                  color: "#374151",
+                }}
+              >
+                {field.label}
+              </label>
+              <input
+                type={field.type}
+                defaultValue={field.value}
+                style={{
+                  width: "100%",
+                  padding: "10px 14px",
+                  border: "1px solid #d1d5db",
+                  borderRadius: 10,
+                  outline: "none",
+                  transition: "border-color 0.2s ease, box-shadow 0.2s ease",
+                }}
+                onFocus={(e) => {
+                  e.target.style.borderColor = "#6366f1";
+                  e.target.style.boxShadow = "0 0 0 3px rgba(99,102,241,0.2)";
+                }}
+                onBlur={(e) => {
+                  e.target.style.borderColor = "#d1d5db";
+                  e.target.style.boxShadow = "none";
+                }}
+              />
+            </div>
+          ))}
+
           <div>
-            <label style={{ display: "block", marginBottom: 4, fontWeight: 500 }}>
-              Full Name
-            </label>
-            <input
-              type="text"
-              defaultValue="John Doe"
+            <label
               style={{
-                width: "100%",
-                padding: "8px 12px",
-                border: "1px solid #d1d5db",
-                borderRadius: 8,
+                display: "block",
+                marginBottom: 6,
+                fontWeight: 500,
+                color: "#374151",
               }}
-            />
-          </div>
-          <div>
-            <label style={{ display: "block", marginBottom: 4, fontWeight: 500 }}>
-              Email
-            </label>
-            <input
-              type="email"
-              defaultValue="john.doe@example.com"
-              style={{
-                width: "100%",
-                padding: "8px 12px",
-                border: "1px solid #d1d5db",
-                borderRadius: 8,
-              }}
-            />
-          </div>
-          <div>
-            <label style={{ display: "block", marginBottom: 4, fontWeight: 500 }}>
-              Phone
-            </label>
-            <input
-              type="tel"
-              defaultValue="+91 98765 43210"
-              style={{
-                width: "100%",
-                padding: "8px 12px",
-                border: "1px solid #d1d5db",
-                borderRadius: 8,
-              }}
-            />
-          </div>
-          <div>
-            <label style={{ display: "block", marginBottom: 4, fontWeight: 500 }}>
+            >
               Location
             </label>
             <select
               style={{
                 width: "100%",
-                padding: "8px 12px",
+                padding: "10px 14px",
                 border: "1px solid #d1d5db",
-                borderRadius: 8,
+                borderRadius: 10,
+                outline: "none",
+                transition: "border-color 0.2s ease, box-shadow 0.2s ease",
+              }}
+              onFocus={(e) => {
+                e.target.style.borderColor = "#6366f1";
+                e.target.style.boxShadow = "0 0 0 3px rgba(99,102,241,0.2)";
+              }}
+              onBlur={(e) => {
+                e.target.style.borderColor = "#d1d5db";
+                e.target.style.boxShadow = "none";
               }}
             >
               <option>Delhi</option>
@@ -88,60 +136,109 @@ const ProfileSettings = () => {
               <option>Lucknow</option>
             </select>
           </div>
+
           <button
             style={{
-              background: "#111827",
+              background: "linear-gradient(90deg, #4f46e5, #6366f1)",
               color: "#fff",
               border: "none",
-              borderRadius: 8,
-              padding: "12px 24px",
+              borderRadius: 10,
+              padding: "12px 28px",
+              fontWeight: 600,
               cursor: "pointer",
-              fontWeight: 500,
+              transition: "transform 0.2s ease, background 0.3s ease",
             }}
+            onMouseEnter={(e) =>
+              (e.currentTarget.style.transform = "scale(1.03)")
+            }
+            onMouseLeave={(e) =>
+              (e.currentTarget.style.transform = "scale(1)")
+            }
           >
-            Save Changes
+            💾 Save Changes
           </button>
         </div>
       </div>
 
-      {/* Settings */}
+      {/* Settings Section */}
       <div
         style={{
-          background: "#fff",
-          border: "1px solid #e5e7eb",
-          borderRadius: 12,
-          padding: 24,
-          maxWidth: 600,
+          background: "#ffffff",
+          borderRadius: 16,
+          boxShadow: "0 4px 20px rgba(0,0,0,0.05)",
+          padding: "32px 28px",
+          width: "100%",
+          maxWidth: 700,
+          transition: "transform 0.2s ease, box-shadow 0.2s ease",
+        }}
+        onMouseEnter={(e) => {
+          e.currentTarget.style.transform = "translateY(-3px)";
+          e.currentTarget.style.boxShadow = "0 8px 30px rgba(0,0,0,0.08)";
+        }}
+        onMouseLeave={(e) => {
+          e.currentTarget.style.transform = "translateY(0)";
+          e.currentTarget.style.boxShadow = "0 4px 20px rgba(0,0,0,0.05)";
         }}
       >
-        <h2 style={{ fontSize: 20, fontWeight: 600, marginBottom: 16 }}>Settings</h2>
-        <div style={{ display: "grid", gap: 16 }}>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-            <span>Email Notifications</span>
-            <input type="checkbox" defaultChecked />
+        <h2
+          style={{
+            fontSize: 22,
+            fontWeight: 600,
+            color: "#1f2937",
+            marginBottom: 20,
+          }}
+        >
+          ⚙️ Settings
+        </h2>
+
+        <div style={{ display: "grid", gap: 18 }}>
+          {[
+            { label: "Email Notifications", checked: true },
+            { label: "SMS Notifications", checked: false },
+            { label: "Marketing Emails", checked: true },
+          ].map((setting, i) => (
+            <div
+              key={i}
+              style={{
+                display: "flex",
+                justifyContent: "space-between",
+                alignItems: "center",
+                padding: "12px 0",
+                borderBottom:
+                  i !== 2 ? "1px solid #e5e7eb" : "1px solid transparent",
+              }}
+            >
+              <span style={{ color: "#374151", fontWeight: 500 }}>
+                {setting.label}
+              </span>
+              <input type="checkbox" defaultChecked={setting.checked} />
+            </div>
+          ))}
+
+          <div style={{ textAlign: "center", marginTop: 24 }}>
+            <button
+              style={{
+                background: "#ef4444",
+                color: "#fff",
+                border: "none",
+                borderRadius: 10,
+                padding: "12px 28px",
+                fontWeight: 600,
+                cursor: "pointer",
+                transition: "transform 0.2s ease, background 0.3s ease",
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.background = "#dc2626";
+                e.currentTarget.style.transform = "scale(1.03)";
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.background = "#ef4444";
+                e.currentTarget.style.transform = "scale(1)";
+              }}
+            >
+              🗑️ Delete Account
+            </button>
           </div>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-            <span>SMS Notifications</span>
-            <input type="checkbox" />
-          </div>
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-            <span>Marketing Emails</span>
-            <input type="checkbox" defaultChecked />
-          </div>
-          <hr style={{ border: "none", borderTop: "1px solid #e5e7eb" }} />
-          <button
-            style={{
-              background: "#dc2626",
-              color: "#fff",
-              border: "none",
-              borderRadius: 8,
-              padding: "12px 24px",
-              cursor: "pointer",
-              fontWeight: 500,
-            }}
-          >
-            Delete Account
-          </button>
         </div>
       </div>
     </div>
@@ -149,3 +246,4 @@ const ProfileSettings = () => {
 };
 
 export default ProfileSettings;
+

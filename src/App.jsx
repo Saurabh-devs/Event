@@ -37,7 +37,9 @@ import PhotographerDetails from './Pages/PhotographerDetails.jsx';
 import Planners from './Pages/Planners.jsx';
 import PlannerDetails from './Pages/PlannerDetails.jsx';
 import Cakes from './Pages/Cakes.jsx';
+import CakeDetails from './Pages/CakeDetails.jsx';
 import Attire from './Pages/Attire.jsx';
+import AttireDetails from './Pages/AttireDetails.jsx';
 import Profilesettings from './Pages/Profilesettings.jsx';
 // General Pages
 import About from './Pages/About.jsx';
@@ -86,10 +88,11 @@ const DashboardRoutes = () => {
        
 
          <Route path="/planners" element={<Planners />} />
-         {/* <Route path="/" element={<Planners />} /> */}
          <Route path="/planner/:id" element={<PlannerDetails />} />   
          <Route path="/cakes" element={<Cakes />} />
+         <Route path="/cakes/:id" element={<CakeDetails />} />
          <Route path="/attire" element={<Attire />} />
+        <Route path="/attire/:id" element={<AttireDetails />} />
          <Route path="/profilesettings" element={<Profilesettings />} />
       </Routes>
     </DashboardLayout>

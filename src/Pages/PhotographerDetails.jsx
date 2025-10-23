@@ -15,11 +15,20 @@ export const photographers = [
     images: ["/images/photo1.jpg", "/images/p2.jpg", "images/p4.jpg"],
     phone: "+91 98765 43210",
     description: "Specializes in wedding and corporate photography.",
-    portfolio: [
-      "/images/p1.jpg","/images/p2.jpg","/images/p4.jpg",
-      "/images/p1.jpg","/images/p2.jpg","/images/p4.jpg",
-      "/images/p1.jpg","/images/p2.jpg","/images/p4.jpg",
-      "/images/p1.jpg","/images/p2.jpg","/images/p4.jpg"
+    portfolio: [ 
+      // "/images/p1.jpg","/images/p2.jpg","/images/p4.jpg",
+      // "/images/p1.jpg","/images/p2.jpg","/images/p4.jpg",
+      // "/images/p1.jpg","/images/p2.jpg","/images/p4.jpg",
+      // "/images/p1.jpg","/images/p2.jpg","/images/p4.jpg",
+       
+      "/images/port1.jpg",
+      "/images/port2.jpg",
+      "/images/port3.jpg",
+      "/images/port4.jpg",
+      "/images/port5.jpg",
+      "/images/port6.jpg",
+
+
     ],
     social: {
         facebook: "https://facebook.com/rajeshphotography",
@@ -59,7 +68,84 @@ export const photographers = [
     images: ["/images/p2.jpg", "images/p3.webp", "images/p4.jpg"],
     phone: "+91 87654 32109",
     description: "Expert in event and portrait photography.",
-    portfolio: ["/images/p2.jpg", "images/p3.webp", "images/p4.jpg"],
+    portfolio: [
+      "/images/port1.jpg",
+      "/images/port2.jpg",
+      "/images/port3.jpg",
+      "/images/port4.jpg",
+      "/images/port5.jpg",
+      "/images/port6.jpg",
+    ],
+    services: [
+      {
+        name: "Portrait Session",
+        duration: "2 hours",
+        includes: ["1 photographer", "15 edited photos", "Online gallery"],
+        price: "₹8,000",
+      },
+      {
+        name: "Event Coverage",
+        duration: "6 hours",
+        includes: ["1 photographer", "50 edited photos", "Print release"],
+        price: "₹20,000",
+      },
+    ],
+    about:
+      "Specializing in portrait and event photography with a creative approach to storytelling through images.",
+    workingHours: ["10:00 AM", "11:00 AM", "12:00 PM", "03:00 PM", "04:00 PM", "05:00 PM"],
+  },
+  {
+    id: 3,
+    name: "Sunil Photography",
+    rating: 4.9,
+    price: "₹35,000",
+    location: "Mumbai",
+    images: ["/images/p2.jpg", "images/p3.webp", "images/p4.jpg"],
+    phone: "+91 87654 32109",
+    description: "Expert in event and portrait photography.",
+    portfolio: [
+      "/images/port1.jpg",
+      "/images/port2.jpg",
+      "/images/port3.jpg",
+      "/images/port4.jpg",
+      "/images/port5.jpg",
+      "/images/port6.jpg",
+    ],
+    services: [
+      {
+        name: "Portrait Session",
+        duration: "2 hours",
+        includes: ["1 photographer", "15 edited photos", "Online gallery"],
+        price: "₹8,000",
+      },
+      {
+        name: "Event Coverage",
+        duration: "6 hours",
+        includes: ["1 photographer", "50 edited photos", "Print release"],
+        price: "₹20,000",
+      },
+    ],
+    about:
+      "Specializing in portrait and event photography with a creative approach to storytelling through images.",
+    workingHours: ["10:00 AM", "11:00 AM", "12:00 PM", "03:00 PM", "04:00 PM", "05:00 PM"],
+  },
+  {
+    id: 4,
+    name: "Sunil Photography",
+    rating: 4.9,
+    price: "₹35,000",
+    location: "Mumbai",
+    images: ["/images/p2.jpg", "images/p3.webp", "images/p4.jpg"],
+    phone: "+91 87654 32109",
+    description: "Expert in event and portrait photography.",
+    portfolio: [
+      "/images/port1.jpg",
+      "/images/port2.jpg",
+      "/images/port3.jpg",
+      "/images/port4.jpg",
+      "/images/port5.jpg",
+      "/images/port6.jpg",
+    ],
     services: [
       {
         name: "Portrait Session",
